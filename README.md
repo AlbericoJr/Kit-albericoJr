@@ -48,40 +48,42 @@ Você não precisa instalar nada nem saber programar. Tudo acontece no navegador
 
 ## Minha Entrega
 
-Na sua cópia, abra este README, clique no lápis (**Edit this file**) e role até aqui. Troque cada frase em itálico pelo que você fez e cole o texto dentro dos blocos já prontos. Para pôr um print, é só colar a imagem com Ctrl+V. No fim, clique em **Commit changes**.
+### Sobre o meu kit
+Adaptei o kit para a rotina de desenvolvimento front-end e mobile, focando em tarefas recorrentes da semana: revisão de código, especificação de formulários e consolidação semanal de entregas (Release Notes).
 
-Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal nos textos e nos prints.
+### Atalhos adaptados e testados
 
-### Minha Tarefa Real
+#### 1. Revisão Técnica de Pull Request
+> **O que fica fixo:** stack (React/Next.js, React Native, TypeScript, Tailwind), critérios de qualidade e separação entre fato e sugestão.  
+> **O que muda a cada uso:** objetivo da PR e diff analisado.
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+*(Cole aqui o bloco do Atalho 1 acima)*
 
-### Meus Atalhos
+#### 2. Spec e Casos de Teste para Formulários
+> **O que fica fixo:** uso de React Hook Form + Zod, formato de saída em tabela e checagem de acessibilidade.  
+> **O que muda a cada uso:** nome do componente e regras de negócio dos campos.
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+*(Cole aqui o bloco do Atalho 2 acima)*
 
-```text
-Cole aqui o seu primeiro atalho, já adaptado.
-```
+---
 
-```text
-Cole aqui o seu segundo atalho, já adaptado.
-```
+### Tarefa real delegada à IA
 
-### Minha Delegação
+**Tarefa:** Consolidação semanal de Release Notes e checklist pré-deploy.
 
-```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
-```
+**Delegação utilizada:**
+*(Cole aqui o bloco "Prompt de Delegação" acima)*
 
-### O Plano da IA
+**Plano aprovado antes da execução:**
+*(Cole aqui o print do plano gerado pela IA usando Ctrl+V)*
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+**Resultado conferido:**
+*(Cole aqui o print do resultado final usando Ctrl+V)*
 
-### O Resultado
-
-_Cole o print do resultado e conte como você conferiu antes de usar._
-
+**O que eu conferi e ajustei antes de usar:**
+- Verifiquei se nenhum dado sensível (e-mail, cliente, URL interna ou chave) apareceu no resumo.
+- Confirmei que os itens listados como "Fatos" correspondiam exatamente aos commits reais.
+- Mantive a publicação e a criação de tag sob aprovação manual.
 ### Como Foi para Você
 
 _Conte em poucas linhas o que mudou no seu dia a dia._
